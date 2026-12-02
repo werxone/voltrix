@@ -20,7 +20,7 @@ you'll get the other edicts on the go, there are like 8 of them, counting awaken
 you can also press g while in awakening to slow down time. it's to be designed in the future so that it doesn't affect the player, but currently it's kinda janky and only works with movement, yet still not fully  
 oh and also, if you want a cool aim line, press ctrl+l to toggle it
 
-### press space to skip the respawn animation. press it again after pressing it for the first time to skip spawn texture rotating phase too
+### press space to skip the respawn animation. press it again after pressing it for the first time to skip spawn texture rotating phase too  
 
 
 
