@@ -20,8 +20,7 @@ you'll get the other edicts on the go, there are like 8 of them, counting awaken
 you can also press g while in awakening to slow down time. it's to be designed in the future so that it doesn't affect the player, but currently it's kinda janky and only works with movement, yet still not fully  
 oh and also, if you want a cool aim line, press ctrl+l to toggle it
 
-press space to skip the respawn animation. press it again after pressing it for the first time to skip spawn texture rotating phase too  
-
+### press space to skip the respawn animation. press it again after pressing it for the first time to skip spawn texture rotating phase too  
 
 Huge shoutout to RundownSD for making non-copyright banger music!! I used one of his songs, VOID STAR, as temporary stage 5 insanity music (aka 66% green thing on your insanity bar). You can listen to his music here: https://music.youtube.com/channel/UCiVv5-44os4P_hzeZTk816Q  
 And for the base insanity stages (1-4), I used this song as yet another temporary music: https://music.youtube.com/watch?v=EQyJnNyGvJg
