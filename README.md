@@ -17,10 +17,11 @@ right click - beam (starter edict)
 q - spark (aim your cursor to deal aoe damage in a beam)  
 e - slayer of atoms (hold and aim your mouse)  
 you'll get the other edicts on the go, there are like 8 of them, counting awakening animation that damages (g)  
+you can also press g while in awakening to slow down time. it's to be designed in the future so that it doesn't affect the player, but currently it's kinda janky and only works with movement, yet still not fully  
 oh and also, if you want a cool aim line, press ctrl+l to toggle it
 
 
 Huge shoutout to RundownSD for making non-copyright banger music!! I used one of his songs, VOID STAR, as temporary stage 5 insanity music (aka 66% green thing on your insanity bar). You can listen to his music here: https://music.youtube.com/channel/UCiVv5-44os4P_hzeZTk816Q  
-And for the base insanity stages (1-4), I used this song as yet another temporary music: [https://music.youtube.com/watch?v=DufHA8k4N9U&si=EllQpk6GwvnwU9tM](https://music.youtube.com/watch?v=EQyJnNyGvJg&si=PSw6L350iyiJoPHH&drli=1)
+And for the base insanity stages (1-4), I used this song as yet another temporary music: https://music.youtube.com/watch?v=EQyJnNyGvJg
 
 If I used any of your content that you want to get removed, please let me know! I will remove it from the game without any hesitation
